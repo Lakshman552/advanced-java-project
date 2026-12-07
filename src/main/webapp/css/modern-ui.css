@@ -1,0 +1,253 @@
+
+/* =================================
+   COURSEHUB - MODERN UI DESIGN
+   ================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* HEADINGS */
+
+h1, h2, h3, h4 {
+    color: #172554;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 26px;
+}
+
+/* NAVIGATION */
+
+nav, .navbar {
+    background: #172554 !important;
+    padding: 16px 5% !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+nav a, .navbar a {
+    color: white !important;
+    text-decoration: none !important;
+    margin: 0 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover, .navbar a:hover {
+    color: #93c5fd !important;
+}
+
+/* PAGE CONTAINERS */
+
+.container, .content, .main-content {
+    padding: 30px;
+}
+
+section, .card, .dashboard-card {
+    border-radius: 14px;
+}
+
+/* LOGIN AND REGISTRATION FORMS */
+
+.login-container,
+.register-container,
+.login-box,
+.form-container {
+    background: white;
+    max-width: 480px;
+    width: 90%;
+    margin: 55px auto;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(15,23,42,0.10);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px 15px;
+    margin: 8px 0 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+    color: #1e293b;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+
+label {
+    font-weight: 600;
+    color: #334155;
+}
+
+/* BUTTONS */
+
+button, input[type="submit"],
+.btn, .button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover, input[type="submit"]:hover,
+.btn:hover, .button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* TABLE DESIGN */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 20px 0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+thead, th {
+    background: #172554;
+    color: white;
+    font-weight: 600;
+}
+
+th, td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr:hover {
+    background: #eff6ff;
+}
+
+/* LINKS */
+
+a {
+    color: #2563eb;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: #1d4ed8;
+}
+
+/* DASHBOARD CARDS */
+
+.card, .dashboard-card {
+    background: white;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.card:hover, .dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+}
+
+/* ADMIN SIDEBAR */
+
+.sidebar {
+    background: #172554 !important;
+    color: white;
+    min-height: 100vh;
+}
+
+.sidebar a {
+    display: block;
+    color: white !important;
+    padding: 14px 20px;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.sidebar a:hover {
+    background: #2563eb;
+}
+
+/* SEARCH BOX */
+
+input[type="search"] {
+    padding: 14px;
+    border-radius: 9px;
+    border: 1px solid #cbd5e1;
+}
+
+/* FOOTER */
+
+footer {
+    background: #172554;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .container, .content, .main-content {
+        padding: 15px;
+    }
+
+    .login-container,
+    .register-container,
+    .login-box,
+    .form-container {
+        width: 95%;
+        padding: 22px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    nav, .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}

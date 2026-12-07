@@ -1,0 +1,686 @@
+
+/* ==========================================
+   COURSEHUB - COMPLETE MODERN UI
+   Theme: Navy + Blue + Purple
+   ========================================== */
+
+:root {
+    --navy: #172554;
+    --blue: #315efb;
+    --purple: #7048e8;
+    --text: #1e293b;
+    --muted: #64748b;
+    --white: #ffffff;
+    --border: #e2e8f0;
+    --shadow: 0 15px 40px rgba(23, 37, 84, .10);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--text);
+    background:
+        radial-gradient(circle at 5% 10%, #dbeafe 0, transparent 30%),
+        radial-gradient(circle at 95% 90%, #e9d5ff 0, transparent 30%),
+        linear-gradient(135deg, #eef2ff, #f8faff) !important;
+    background-attachment: fixed !important;
+}
+
+h1, h2, h3, h4, h5 {
+    color: var(--navy);
+    font-weight: 750;
+}
+
+p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+a {
+    color: var(--blue);
+    transition: .25s ease;
+}
+
+/* ==========================================
+   NAVIGATION
+   ========================================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 17px 6%;
+    background: var(--navy) !important;
+    box-shadow: 0 5px 20px rgba(0,0,0,.12);
+}
+
+.logo {
+    color: white;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #93c5fd;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white !important;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #93c5fd !important;
+}
+
+.nav-links .nav-login,
+.nav-links .nav-register {
+    padding: 10px 19px;
+    border-radius: 9px;
+    background: var(--blue);
+}
+
+/* ==========================================
+   HOMEPAGE
+   ========================================== */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    align-items: center;
+    gap: 45px;
+    padding: 75px 7%;
+    min-height: 570px;
+}
+
+.hero-content h1 {
+    font-size: clamp(36px, 4vw, 55px);
+    line-height: 1.2;
+    color: var(--navy);
+}
+
+.hero-content p {
+    font-size: 17px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 9px 17px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    border-radius: 30px;
+    font-weight: 700;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 13px 23px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.primary-btn {
+    color: white !important;
+    background: linear-gradient(120deg, var(--blue), var(--purple));
+}
+
+.secondary-btn {
+    color: var(--blue) !important;
+    background: white;
+    border: 1px solid var(--blue);
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+}
+
+.image-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+.book-icon {
+    font-size: 55px;
+}
+
+.statistics {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.statistics h2 {
+    color: var(--blue);
+    font-size: 30px;
+}
+
+.features,
+.course-section {
+    padding: 70px 7%;
+}
+
+.features {
+    background: rgba(255,255,255,.8);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+}
+
+.feature-container,
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.feature-card,
+.course-card {
+    padding: 30px;
+    text-align: center;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    transition: .3s;
+}
+
+.feature-card:hover,
+.course-card:hover {
+    transform: translateY(-6px);
+}
+
+.feature-icon {
+    font-size: 40px;
+}
+
+.footer {
+    padding: 35px;
+    text-align: center;
+    background: var(--navy);
+    color: white;
+}
+
+.footer h2,
+.footer p {
+    color: white;
+}
+
+/* ==========================================
+   COMMON WHITE CARDS
+   ========================================== */
+
+.container,
+.dashboard,
+.login-card,
+.login-box {
+    width: min(900px, 92%);
+    margin: 45px auto;
+    padding: 38px;
+    background: rgba(255,255,255,.96) !important;
+    border: 1px solid rgba(255,255,255,.9);
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+.container {
+    max-width: 1050px;
+}
+
+.dashboard {
+    max-width: 650px;
+    text-align: center;
+    padding: 45px;
+}
+
+.login-card,
+.login-box {
+    max-width: 510px;
+    padding: 35px;
+}
+
+.container h2,
+.dashboard h1,
+.dashboard h2,
+.login-card h2,
+.login-box h2 {
+    text-align: center;
+    color: var(--navy) !important;
+}
+
+.dashboard h1 {
+    font-size: 38px;
+}
+
+.dashboard h2 {
+    font-size: 30px;
+}
+
+.dashboard p {
+    font-size: 18px;
+    color: #334155 !important;
+}
+
+/* ==========================================
+   LOGIN ROLE TABS
+   ========================================== */
+
+.role-buttons {
+    display: flex;
+    width: 100%;
+    margin: 25px 0;
+}
+
+.role-buttons .role-btn {
+    width: 50%;
+    padding: 14px;
+    border: 1px solid var(--blue);
+    border-radius: 0;
+    background: white !important;
+    color: var(--blue) !important;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.role-buttons .role-btn.active {
+    background: var(--blue) !important;
+    color: white !important;
+}
+
+.role-buttons .role-btn:first-child {
+    border-radius: 10px 0 0 10px;
+}
+
+.role-buttons .role-btn:last-child {
+    border-radius: 0 10px 10px 0;
+}
+
+.login-card .brand {
+    color: var(--blue);
+    text-align: center;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.login-card .subtitle,
+.login-box .subtitle {
+    text-align: center;
+}
+
+/* ==========================================
+   BUTTONS
+   ========================================== */
+
+button,
+input[type="submit"],
+.dashboard a,
+.add-btn,
+.dashboard-btn,
+.primary-btn {
+    background: linear-gradient(120deg, var(--blue), var(--purple));
+    color: white !important;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 22px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+button:hover,
+input[type="submit"]:hover,
+.dashboard a:hover,
+.add-btn:hover,
+.dashboard-btn:hover {
+    background: linear-gradient(120deg, #2448d8, #5731c8);
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+.dashboard a {
+    display: block;
+    margin: 18px 0;
+    width: 100%;
+}
+
+.edit-btn {
+    display: inline-block;
+    padding: 9px 15px;
+    background: #0d9488;
+    color: white !important;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.delete-btn {
+    background: #dc3545 !important;
+    color: white !important;
+    padding: 9px 15px;
+    border-radius: 7px;
+}
+
+.back,
+.cancel {
+    display: inline-block;
+    margin-top: 18px;
+    text-decoration: none;
+}
+
+/* ==========================================
+   FORMS AND INPUTS
+   ========================================== */
+
+form label,
+label {
+    display: block;
+    margin: 12px 0 5px;
+    color: var(--navy);
+    font-weight: 600;
+}
+
+input:not([type="submit"]):not([type="hidden"]),
+select,
+textarea {
+    width: 100%;
+    padding: 14px 15px;
+    margin: 7px 0 16px;
+    background: white;
+    color: var(--text);
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(49,94,251,.13);
+}
+
+.login-btn {
+    width: 100%;
+}
+
+/* ==========================================
+   TABLES
+   ========================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(15,23,42,.06);
+}
+
+th {
+    padding: 16px;
+    background: var(--navy);
+    color: white !important;
+    text-align: left;
+    font-size: 14px;
+}
+
+td {
+    padding: 14px 16px;
+    color: #334155;
+    border-bottom: 1px solid var(--border);
+}
+
+tr:hover td {
+    background: #f1f5ff;
+}
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.action-buttons form {
+    margin: 0;
+}
+
+.empty {
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+}
+
+/* ==========================================
+   ADMIN DASHBOARD
+   ========================================== */
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 28px 16px;
+    background: linear-gradient(180deg, #172554, #312e81) !important;
+    color: white;
+    z-index: 10;
+}
+
+.sidebar h2 {
+    color: white !important;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 14px 17px;
+    margin: 8px 0;
+    color: white !important;
+    text-decoration: none;
+    border-radius: 9px;
+    transition: .2s;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,.17);
+}
+
+.main {
+    margin-left: 250px;
+    padding: 40px;
+    min-height: 100vh;
+}
+
+.main h1 {
+    color: var(--navy);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin: 30px 0;
+}
+
+.card {
+    padding: 25px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    box-shadow: var(--shadow);
+}
+
+.card h3 {
+    color: var(--muted);
+}
+
+.card .number {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.blue {
+    color: var(--blue);
+}
+
+.green {
+    color: #16a34a;
+}
+
+.purple {
+    color: var(--purple);
+}
+
+.welcome {
+    padding: 28px;
+    background: white;
+    border-radius: 17px;
+    box-shadow: var(--shadow);
+}
+
+/* ==========================================
+   ALERT MESSAGES
+   ========================================== */
+
+.error {
+    padding: 12px;
+    background: #fee2e2;
+    color: #b91c1c !important;
+    border-radius: 8px;
+}
+
+.success {
+    padding: 12px;
+    background: #dcfce7;
+    color: #166534 !important;
+    border-radius: 8px;
+}
+
+/* ==========================================
+   RESPONSIVE MOBILE DESIGN
+   ========================================== */
+
+@media (max-width: 850px) {
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-buttons,
+    .statistics {
+        justify-content: center;
+    }
+
+    .feature-container,
+    .course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        position: relative;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container,
+    .dashboard,
+    .login-card,
+    .login-box {
+        width: 94%;
+        margin: 20px auto;
+        padding: 22px;
+    }
+
+    .feature-container,
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .main {
+        padding: 15px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .statistics {
+        gap: 20px;
+    }
+}
